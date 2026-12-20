@@ -1,4 +1,4 @@
-
+改动文件仅两个：pyproject.toml、kirara_ai/database/manager.py。
 <p align="center">
   <h2 align="center">Kirara AI</h2>
   <p align="center">
